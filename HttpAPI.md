@@ -3,6 +3,10 @@ All responses are in the json format
    - `/games/` `GET` List of all games that this user is allowed to see
    - `/games/%d` `GET` Show details of game with id %d
    - `/games/play` `POST` parameters: `selected`: json of array of ids of selected features, `useless`: json of array of features that are marked useless. returns an integer of the score of that round
+   - `/games/%d/start` `POST` starts a round in game with id %d. Will return a list of features that for the specific game
+   - `/games/%d/accept` `POST` Accepts the invite to game with gameId %d
+   - `/games/%d/decline` `POST` Declines an invite to the game with gameId %d
+   - `/games/%d/skip` `POST` Skips a round in the current game. parameters: `useless`: json of array of features that are marked useless.
 
 - Login `/login/`
    - `/login` `POST` parameters: `email` `password` `organiser`( on if it is an organiser, anything else if not) Logs a user in
