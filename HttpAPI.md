@@ -17,3 +17,16 @@ All responses are in the json format
    - `/create/setParam` `POST` parameters: `option`: name of the option, `data`: data string of the option
    - `/create/savePattern` `POST` parameters `title`: title of the new pattern. saves the current selection of paramets as pattern with given title
    - `/create/loadPattern` `POST` parameter: `pattern`: json object of the pattern that is to be loaded. Best to just use the objects that were returned in `/create/patterns`
+- `/users` everything to do with the user( email, score, language etc.)
+   - `/users` `GET` gets the current user as an json object
+   - `/users/daily` `GET` gets the current daily challenge as an json object
+   - `/users/achievments` `GET` gets a list of all achievments as jason objects
+   - `/users/leaderboard` `GET` gets the leaderboard as a json object
+   - `/users/streak` `GET` gets the current streak as a json object 
+   - `/users/score` `GET` gets the score as an json object
+   - `/users/notifications` `GET` gets all notifications as a string/json
+   - `/users/setEmail` `POST` sets email of the logged in user
+   - `/users/setPassword` `POST` sets password of the logged in user
+   - `/users/setLanguage` `POST` sets the language of the logged in user
+   - `/users/recoverPassword` `POST` send an email with an recovery link to the users email adress
+   - `/users/validateEmail` `POST` validates the current users email adress to be used in password recovery
