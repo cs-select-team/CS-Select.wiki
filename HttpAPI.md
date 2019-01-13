@@ -25,8 +25,8 @@ All responses are in the json format
    - `/users/streak` `GET` gets the current streak as a json object 
    - `/users/score` `GET` gets the score as an json object
    - `/users/notifications` `GET` gets all notifications as a string/json
-   - `/users/setEmail` `POST` sets email of the logged in user
-   - `/users/setPassword` `POST` sets password of the logged in user
-   - `/users/setLanguage` `POST` sets the language of the logged in user
+   - `/users/setEmail` `POST` sets email of the logged in user. parameters: `email`: new email adress
+   - `/users/setPassword` `POST` sets password of the logged in user. parameters: `password`: new password
+   - `/users/setLanguage` `POST` sets the language of the logged in user. parameters: `lang`: new language-code
    - `/users/recoverPassword` `POST` send an email with an recovery link to the users email adress
-   - `/users/validateEmail` `POST` validates the current users email adress to be used in password recovery
+   - `/users/validateEmail` `POST` validates the current users email adress to be used in password recovery. parameters: `email` email adress of which to recover the password
